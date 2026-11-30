@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T13:58:51.067493+00:00",
+  "updatedAt": "2026-11-30T16:38:13.093161+00:00",
   "source": "myfin.by",
-  "count": 211,
+  "count": 210,
   "offers": [
     {
       "bank": "Банк ВТБ (Беларусь)",
@@ -148,22 +148,6 @@
         "Капитализация"
       ],
       "url": "https://myfin.by/bank/bnbank/vklady/2201-bezotzyvnyj-vklad-taksa-top?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "Паритетбанк",
-      "bankSlug": "paritetbank",
-      "product": "Безотзывный Online на 37 месяцев",
-      "currency": "BYN",
-      "rate": 13.5,
-      "termMonths": 37,
-      "yieldTotal": 51.27,
-      "capitalization": true,
-      "tags": [
-        "Капитализация",
-        "Фиксированная ставка",
-        "Снятие процентов"
-      ],
-      "url": "https://myfin.by/bank/paritetbank/vklady/2204-bezotzyvnyj-online-na-13-mesacev-v-byn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
       "bank": "Сбер Банк",
