@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:40:24.319893+00:00",
+  "updatedAt": "2026-12-04T05:45:56.263910+00:00",
   "source": "myfin.by",
   "count": 211,
   "offers": [
@@ -1079,9 +1079,9 @@
       "bankSlug": "alfabank",
       "product": "Альфа Вклад (безотзывный) в BYN с эффективной ставкой",
       "currency": "BYN",
-      "rate": 4.0,
+      "rate": 4.5,
       "termMonths": 2,
-      "yieldTotal": 0.51,
+      "yieldTotal": 0.57,
       "capitalization": true,
       "tags": [
         "Пополнение",
@@ -2650,6 +2650,22 @@
       "url": "https://myfin.by/bank/paritetbank/vklady/2004-bezotzyvnyyi-online?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
+      "bank": "Альфа Банк",
+      "bankSlug": "alfabank",
+      "product": "Альфа-Вклад (безотзывный) в валюте",
+      "currency": "USD",
+      "rate": 0.5,
+      "termMonths": 5,
+      "yieldTotal": 0.16,
+      "capitalization": true,
+      "tags": [
+        "Пополнение",
+        "Капитализация",
+        "Фиксированная ставка"
+      ],
+      "url": "https://myfin.by/bank/alfabank/vklady/1997-alfa-vklad-bezotzyvnyyi-v-byn-na-7-mesyatsev?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
       "bank": "Паритетбанк",
       "bankSlug": "paritetbank",
       "product": "Стабильный доход",
@@ -2717,6 +2733,22 @@
       "url": "https://myfin.by/bank/belagroprombank/vklady/1809-plyus-k-stabilnosti-v-valyute?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
+      "bank": "Белинвестбанк",
+      "bankSlug": "belinvestbank",
+      "product": "Детский",
+      "currency": "USD",
+      "rate": 0.5,
+      "termMonths": 37,
+      "yieldTotal": 2.53,
+      "capitalization": true,
+      "tags": [
+        "Пополнение",
+        "Капитализация",
+        "Фиксированная ставка"
+      ],
+      "url": "https://myfin.by/bank/belinvestbank/vklady/1933-detskiyi-bezotzyvnyyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
       "bank": "МТбанк",
       "bankSlug": "mtbank",
       "product": "Актуальный безотзывный на 12 мес.",
@@ -2732,22 +2764,6 @@
         "Снятие процентов"
       ],
       "url": "https://myfin.by/bank/mtbank/vklady/1421-aktualjnyyi-bezotzyvnyyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "Белинвестбанк",
-      "bankSlug": "belinvestbank",
-      "product": "Детский",
-      "currency": "USD",
-      "rate": 0.5,
-      "termMonths": 37,
-      "yieldTotal": 2.53,
-      "capitalization": true,
-      "tags": [
-        "Пополнение",
-        "Капитализация",
-        "Фиксированная ставка"
-      ],
-      "url": "https://myfin.by/bank/belinvestbank/vklady/1933-detskiyi-bezotzyvnyyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
       "bank": "Технобанк",
@@ -2800,22 +2816,6 @@
       "url": "https://myfin.by/bank/belinvestbank/vklady/661-lichnyyi-vybor-bezotzyvnoyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
-      "bank": "Белинвестбанк",
-      "bankSlug": "belinvestbank",
-      "product": "Личный выбор (безотзывный) в валюте online",
-      "currency": "USD",
-      "rate": 0.5,
-      "termMonths": 24,
-      "yieldTotal": 1.0,
-      "capitalization": true,
-      "tags": [
-        "Пополнение",
-        "Капитализация",
-        "Фиксированная ставка"
-      ],
-      "url": "https://myfin.by/bank/belinvestbank/vklady/2060-lichnyyi-vybor-bezotzyvnyyi-v-valyute-online?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
       "bank": "Белгазпромбанк",
       "bankSlug": "belgazprombank",
       "product": "На 3 месяца лояльный VIP (безотзывный)",
@@ -2833,20 +2833,35 @@
       "url": "https://myfin.by/bank/belgazprombank/vklady/2196-na-3-mesaca-loalnyj-vip-bezotzyvnyj?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
-      "bank": "Альфа Банк",
-      "bankSlug": "alfabank",
-      "product": "Альфа-Вклад (безотзывный) в валюте",
+      "bank": "Белинвестбанк",
+      "bankSlug": "belinvestbank",
+      "product": "Личный выбор (безотзывный) в валюте online",
       "currency": "USD",
-      "rate": 0.25,
-      "termMonths": 5,
-      "yieldTotal": 0.08,
+      "rate": 0.5,
+      "termMonths": 24,
+      "yieldTotal": 1.0,
       "capitalization": true,
       "tags": [
         "Пополнение",
         "Капитализация",
         "Фиксированная ставка"
       ],
-      "url": "https://myfin.by/bank/alfabank/vklady/1997-alfa-vklad-bezotzyvnyyi-v-byn-na-7-mesyatsev?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+      "url": "https://myfin.by/bank/belinvestbank/vklady/2060-lichnyyi-vybor-bezotzyvnyyi-v-valyute-online?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
+      "bank": "Технобанк",
+      "bankSlug": "technobank",
+      "product": "Отличный",
+      "currency": "USD",
+      "rate": 0.4,
+      "termMonths": 12,
+      "yieldTotal": 0.31,
+      "capitalization": true,
+      "tags": [
+        "Капитализация",
+        "Фиксированная ставка"
+      ],
+      "url": "https://myfin.by/bank/technobank/vklady/1297-otlichnyyi-bezotzyvnoyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
       "bank": "Банк Решение",
@@ -2865,36 +2880,6 @@
         "Еще"
       ],
       "url": "https://myfin.by/bank/reshenie/vklady/1424-formula-uspeha?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "Технобанк",
-      "bankSlug": "technobank",
-      "product": "Отличный",
-      "currency": "USD",
-      "rate": 0.4,
-      "termMonths": 12,
-      "yieldTotal": 0.31,
-      "capitalization": true,
-      "tags": [
-        "Капитализация",
-        "Фиксированная ставка"
-      ],
-      "url": "https://myfin.by/bank/technobank/vklady/1297-otlichnyyi-bezotzyvnoyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "Цептер Банк",
-      "bankSlug": "zepterbank",
-      "product": "В иностранной валюте",
-      "currency": "USD",
-      "rate": 0.1,
-      "termMonths": 6,
-      "yieldTotal": 0.04,
-      "capitalization": false,
-      "tags": [
-        "Пополнение",
-        "Фиксированная ставка"
-      ],
-      "url": "https://myfin.by/bank/zepterbank/vklady/2029-v-inostrannoyi-valyute?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
       "bank": "Технобанк",
@@ -2957,6 +2942,21 @@
         "Фиксированная ставка"
       ],
       "url": "https://myfin.by/bank/statusbank/vklady/1910-status-dostupnyyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
+      "bank": "Цептер Банк",
+      "bankSlug": "zepterbank",
+      "product": "В иностранной валюте",
+      "currency": "USD",
+      "rate": 0.1,
+      "termMonths": 6,
+      "yieldTotal": 0.04,
+      "capitalization": false,
+      "tags": [
+        "Пополнение",
+        "Фиксированная ставка"
+      ],
+      "url": "https://myfin.by/bank/zepterbank/vklady/2029-v-inostrannoyi-valyute?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
       "bank": "Беларусбанк",
