@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T05:45:56.263910+00:00",
+  "updatedAt": "2026-12-05T14:03:19.621839+00:00",
   "source": "myfin.by",
-  "count": 211,
+  "count": 210,
   "offers": [
     {
       "bank": "Банк ВТБ (Беларусь)",
@@ -99,23 +99,6 @@
         "Фиксированная ставка"
       ],
       "url": "https://myfin.by/bank/bvebank/vklady/1435-universaljnyyi-bezotzyvnyyi-s-fiksirovannoyi-stavkoyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "Нео Банк Азия",
-      "bankSlug": "neobank",
-      "product": "Нео Безотзывный Online на 13 месяцев (ежедневная капитализация)",
-      "currency": "BYN",
-      "rate": 10.5,
-      "termMonths": 13,
-      "yieldTotal": 11.99,
-      "capitalization": true,
-      "tags": [
-        "Пополнение",
-        "Капитализация",
-        "Фиксированная ставка",
-        "Снятие процентов"
-      ],
-      "url": "https://myfin.by/bank/neobank/vklady/2205-neo-bezotzyvnyj-online-na-13-mesacev-ezednevnaa-kapitalizacia?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
       "bank": "Банк БелВЭБ",
