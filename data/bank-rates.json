@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:17:39.287629+00:00",
+  "updatedAt": "2026-12-09T18:43:50.785520+00:00",
   "source": "myfin.by",
   "count": 210,
   "offers": [
@@ -122,9 +122,9 @@
       "bankSlug": "bnbank",
       "product": "Такса ТОП безотзывный в BYN",
       "currency": "BYN",
-      "rate": 14.33,
+      "rate": 13.5,
       "termMonths": 37,
-      "yieldTotal": 55.15,
+      "yieldTotal": 51.27,
       "capitalization": true,
       "tags": [
         "Пополнение",
@@ -696,38 +696,6 @@
       "url": "https://myfin.by/bank/zepterbank/vklady/2030-v-belorusskih-rublyah?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
-      "bank": "Беларусбанк",
-      "bankSlug": "belarusbank",
-      "product": "Правильный выбор онлайн (безотзывный) в BYN",
-      "currency": "BYN",
-      "rate": 4.7,
-      "termMonths": 2,
-      "yieldTotal": 0.44,
-      "capitalization": true,
-      "tags": [
-        "Пополнение",
-        "Капитализация",
-        "Снятие процентов"
-      ],
-      "url": "https://myfin.by/bank/belarusbank/vklady/2110-pravilnyyi-vybor-onlayin-bezotzyvnyyi-v-byn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "Беларусбанк",
-      "bankSlug": "belarusbank",
-      "product": "Успешный Безотзывный Онл@йн",
-      "currency": "BYN",
-      "rate": 11.15,
-      "termMonths": 13,
-      "yieldTotal": 12.78,
-      "capitalization": true,
-      "tags": [
-        "Пополнение",
-        "Капитализация",
-        "Снятие процентов"
-      ],
-      "url": "https://myfin.by/bank/belarusbank/vklady/2006-uspeshnyyi-bezotzyvnyyi-onlyin?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
       "bank": "Приорбанк",
       "bankSlug": "priorbank",
       "product": "Пять звёзд. Скала",
@@ -760,53 +728,6 @@
         "Снятие процентов"
       ],
       "url": "https://myfin.by/bank/priorbank/vklady/1641-yelektronnyyi-depozit-vyshenet-bezotzyvnyyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "Беларусбанк",
-      "bankSlug": "belarusbank",
-      "product": "Правильный выбор (безотзывный) в BYN",
-      "currency": "BYN",
-      "rate": 4.5,
-      "termMonths": 2,
-      "yieldTotal": 0.43,
-      "capitalization": true,
-      "tags": [
-        "Пополнение",
-        "Капитализация",
-        "Снятие процентов"
-      ],
-      "url": "https://myfin.by/bank/belarusbank/vklady/2108-pravilnyyi-vybor-bezotzyvnyyi-v-byn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "Беларусбанк",
-      "bankSlug": "belarusbank",
-      "product": "Растем вместе (безотзывный) в BYN",
-      "currency": "BYN",
-      "rate": 13.25,
-      "termMonths": 60,
-      "yieldTotal": 93.26,
-      "capitalization": true,
-      "tags": [
-        "Пополнение",
-        "Капитализация",
-        "Снятие процентов"
-      ],
-      "url": "https://myfin.by/bank/belarusbank/vklady/2112-rastem-vmeste-bezotzyvnyyi-v-byn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "Беларусбанк",
-      "bankSlug": "belarusbank",
-      "product": "Успешный Безотзывный",
-      "currency": "BYN",
-      "rate": 11.05,
-      "termMonths": 13,
-      "yieldTotal": 12.66,
-      "capitalization": true,
-      "tags": [
-        "Капитализация",
-        "Снятие процентов"
-      ],
-      "url": "https://myfin.by/bank/belarusbank/vklady/1816-uspeshnyyi-bezotzyvnyyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
       "bank": "Белинвестбанк",
@@ -856,6 +777,22 @@
       "url": "https://myfin.by/bank/bps-sberbank/vklady/1775-sohranyayi-bezotzyvnyyi-v-byn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
+      "bank": "Беларусбанк",
+      "bankSlug": "belarusbank",
+      "product": "Правильный выбор онлайн (безотзывный) в BYN",
+      "currency": "BYN",
+      "rate": 4.3,
+      "termMonths": 2,
+      "yieldTotal": 0.41,
+      "capitalization": true,
+      "tags": [
+        "Пополнение",
+        "Капитализация",
+        "Снятие процентов"
+      ],
+      "url": "https://myfin.by/bank/belarusbank/vklady/2110-pravilnyyi-vybor-onlayin-bezotzyvnyyi-v-byn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
       "bank": "Технобанк",
       "bankSlug": "technobank",
       "product": "ТриоГранд",
@@ -886,6 +823,69 @@
         "Снятие процентов"
       ],
       "url": "https://myfin.by/bank/reshenie/vklady/2173-versina-uspeha?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
+      "bank": "Беларусбанк",
+      "bankSlug": "belarusbank",
+      "product": "Успешный Безотзывный Онл@йн",
+      "currency": "BYN",
+      "rate": 10.85,
+      "termMonths": 13,
+      "yieldTotal": 12.41,
+      "capitalization": true,
+      "tags": [
+        "Пополнение",
+        "Капитализация",
+        "Снятие процентов"
+      ],
+      "url": "https://myfin.by/bank/belarusbank/vklady/2006-uspeshnyyi-bezotzyvnyyi-onlyin?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
+      "bank": "Беларусбанк",
+      "bankSlug": "belarusbank",
+      "product": "Правильный выбор (безотзывный) в BYN",
+      "currency": "BYN",
+      "rate": 4.2,
+      "termMonths": 2,
+      "yieldTotal": 0.4,
+      "capitalization": true,
+      "tags": [
+        "Пополнение",
+        "Капитализация",
+        "Снятие процентов"
+      ],
+      "url": "https://myfin.by/bank/belarusbank/vklady/2108-pravilnyyi-vybor-bezotzyvnyyi-v-byn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
+      "bank": "Беларусбанк",
+      "bankSlug": "belarusbank",
+      "product": "Растем вместе (безотзывный) в BYN",
+      "currency": "BYN",
+      "rate": 12.85,
+      "termMonths": 60,
+      "yieldTotal": 89.47,
+      "capitalization": true,
+      "tags": [
+        "Пополнение",
+        "Капитализация",
+        "Снятие процентов"
+      ],
+      "url": "https://myfin.by/bank/belarusbank/vklady/2112-rastem-vmeste-bezotzyvnyyi-v-byn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
+      "bank": "Беларусбанк",
+      "bankSlug": "belarusbank",
+      "product": "Успешный Безотзывный",
+      "currency": "BYN",
+      "rate": 10.75,
+      "termMonths": 13,
+      "yieldTotal": 12.29,
+      "capitalization": true,
+      "tags": [
+        "Капитализация",
+        "Снятие процентов"
+      ],
+      "url": "https://myfin.by/bank/belarusbank/vklady/1816-uspeshnyyi-bezotzyvnyyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
       "bank": "МТбанк",
@@ -1192,20 +1192,35 @@
       "url": "https://myfin.by/bank/belagroprombank/vklady/2114-dohodnyyi-plyus?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
-      "bank": "Беларусбанк",
-      "bankSlug": "belarusbank",
-      "product": "Дамский к@приз (безотзывный)",
+      "bank": "БНБ-Банк",
+      "bankSlug": "bnbank",
+      "product": "Такса безотзывный в BYN (капитализация)",
       "currency": "BYN",
-      "rate": 11.15,
-      "termMonths": 13,
-      "yieldTotal": 12.78,
+      "rate": 6.2,
+      "termMonths": 1,
+      "yieldTotal": 0.46,
       "capitalization": true,
       "tags": [
         "Пополнение",
         "Капитализация",
-        "Снятие процентов"
+        "Фиксированная ставка"
       ],
-      "url": "https://myfin.by/bank/belarusbank/vklady/1823-damskiyi-kpriz-bezotzyvnyyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+      "url": "https://myfin.by/bank/bnbank/vklady/1951-srochnyyi-bezotzyvnyyi-byn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
+      "bank": "БНБ-Банк",
+      "bankSlug": "bnbank",
+      "product": "Такса безотзывный в BYN (проценты на счет)",
+      "currency": "BYN",
+      "rate": 6.8,
+      "termMonths": 3,
+      "yieldTotal": 1.29,
+      "capitalization": false,
+      "tags": [
+        "Пополнение",
+        "Фиксированная ставка"
+      ],
+      "url": "https://myfin.by/bank/bnbank/vklady/2131-bezotzyvnyyi-vklad-v-byn-protsenty-na-schet?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
       "bank": "Альфа Банк",
@@ -1223,6 +1238,22 @@
         "Фиксированная ставка"
       ],
       "url": "https://myfin.by/bank/alfabank/vklady/1742-alfa-grand?utm_source=myfin&utm_medium=organic&utm_campaign=product"
+    },
+    {
+      "bank": "Беларусбанк",
+      "bankSlug": "belarusbank",
+      "product": "Дамский к@приз (безотзывный)",
+      "currency": "BYN",
+      "rate": 10.85,
+      "termMonths": 13,
+      "yieldTotal": 12.41,
+      "capitalization": true,
+      "tags": [
+        "Пополнение",
+        "Капитализация",
+        "Снятие процентов"
+      ],
+      "url": "https://myfin.by/bank/belarusbank/vklady/1823-damskiyi-kpriz-bezotzyvnyyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
       "bank": "Альфа Банк",
@@ -1362,37 +1393,6 @@
       "url": "https://myfin.by/bank/bps-sberbank/vklady/2175-sberegaj?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
-      "bank": "БНБ-Банк",
-      "bankSlug": "bnbank",
-      "product": "Такса безотзывный в BYN (капитализация)",
-      "currency": "BYN",
-      "rate": 7.0,
-      "termMonths": 1,
-      "yieldTotal": 0.52,
-      "capitalization": true,
-      "tags": [
-        "Пополнение",
-        "Капитализация",
-        "Фиксированная ставка"
-      ],
-      "url": "https://myfin.by/bank/bnbank/vklady/1951-srochnyyi-bezotzyvnyyi-byn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "БНБ-Банк",
-      "bankSlug": "bnbank",
-      "product": "Такса безотзывный в BYN (проценты на счет)",
-      "currency": "BYN",
-      "rate": 7.0,
-      "termMonths": 1,
-      "yieldTotal": 0.52,
-      "capitalization": false,
-      "tags": [
-        "Пополнение",
-        "Фиксированная ставка"
-      ],
-      "url": "https://myfin.by/bank/bnbank/vklady/2131-bezotzyvnyyi-vklad-v-byn-protsenty-na-schet?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
       "bank": "Цептер Банк",
       "bankSlug": "zepterbank",
       "product": "Цептер 180 Онлайн",
@@ -1504,9 +1504,9 @@
       "bankSlug": "belarusbank",
       "product": "Сберегай онл@йн",
       "currency": "BYN",
-      "rate": 7.0,
+      "rate": 6.5,
       "termMonths": 4,
-      "yieldTotal": 1.78,
+      "yieldTotal": 1.65,
       "capitalization": true,
       "tags": [
         "Пополнение",
@@ -1521,9 +1521,9 @@
       "bankSlug": "belarusbank",
       "product": "Безотзывный для нерезидентов",
       "currency": "BYN",
-      "rate": 8.5,
+      "rate": 7.8,
       "termMonths": 6,
-      "yieldTotal": 3.27,
+      "yieldTotal": 3.0,
       "capitalization": true,
       "tags": [
         "Пополнение",
