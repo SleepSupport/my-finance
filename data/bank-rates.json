@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:45:03.978593+00:00",
+  "updatedAt": "2026-12-14T22:00:32.155761+00:00",
   "source": "myfin.by",
   "count": 210,
   "offers": [
@@ -2372,9 +2372,9 @@
       "bankSlug": "belagroprombank",
       "product": "Плюс VIP",
       "currency": "USD",
-      "rate": 0.5,
+      "rate": 0.8,
       "termMonths": 6,
-      "yieldTotal": 0.39,
+      "yieldTotal": 0.59,
       "capitalization": true,
       "tags": [
         "Пополнение",
