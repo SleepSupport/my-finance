@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:41:25.305388+00:00",
+  "updatedAt": "2026-12-22T12:26:47.079506+00:00",
   "source": "myfin.by",
   "count": 210,
   "offers": [
@@ -2176,7 +2176,7 @@
       "currency": "BYN",
       "rate": 3.0,
       "termMonths": 1,
-      "yieldTotal": 28.36,
+      "yieldTotal": 0.01,
       "capitalization": true,
       "tags": [
         "Пополнение",
@@ -2982,7 +2982,7 @@
       "currency": "USD",
       "rate": 0.001,
       "termMonths": 1,
-      "yieldTotal": 0.01,
+      "yieldTotal": 1.89,
       "capitalization": true,
       "tags": [
         "Пополнение",
@@ -3362,7 +3362,7 @@
       "currency": "EUR",
       "rate": 0.001,
       "termMonths": 1,
-      "yieldTotal": 0.01,
+      "yieldTotal": 1.89,
       "capitalization": true,
       "tags": [
         "Пополнение",
