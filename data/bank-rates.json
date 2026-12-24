@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T12:01:17.157869+00:00",
+  "updatedAt": "2026-12-24T12:09:51.201205+00:00",
   "source": "myfin.by",
-  "count": 210,
+  "count": 209,
   "offers": [
     {
       "bank": "Банк ВТБ (Беларусь)",
@@ -137,9 +137,9 @@
       "bankSlug": "bps-sberbank",
       "product": "Сохраняй безотзывный в BYN Online",
       "currency": "BYN",
-      "rate": 5.4,
+      "rate": 4.9,
       "termMonths": 2,
-      "yieldTotal": 1.02,
+      "yieldTotal": 0.92,
       "capitalization": true,
       "tags": [
         "Пополнение",
@@ -596,23 +596,6 @@
       "url": "https://myfin.by/bank/bvebank/vklady/840-universaljnyyi-s-plavayuscheyi-protsentnoyi-stavkoyi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
     },
     {
-      "bank": "Сбер Банк",
-      "bankSlug": "bps-sberbank",
-      "product": "Приумножай+ Online (отзывный)",
-      "currency": "BYN",
-      "rate": 4.5,
-      "termMonths": 1,
-      "yieldTotal": 0.33,
-      "capitalization": true,
-      "tags": [
-        "Капитализация",
-        "Досрочное снятие",
-        "Пролонгация",
-        "Фиксированная ставка"
-      ],
-      "url": "https://myfin.by/bank/bps-sberbank/vklady/984-priumnozhayi?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
       "bank": "Технобанк",
       "bankSlug": "technobank",
       "product": "Дуэт",
@@ -826,9 +809,9 @@
       "bankSlug": "bps-sberbank",
       "product": "Приумножай+ (отзывный)",
       "currency": "BYN",
-      "rate": 4.5,
+      "rate": 6.0,
       "termMonths": 1,
-      "yieldTotal": 0.33,
+      "yieldTotal": 0.44,
       "capitalization": true,
       "tags": [
         "Капитализация",
@@ -1077,9 +1060,9 @@
       "bankSlug": "bps-sberbank",
       "product": "Сохраняй безотзывный в BYN",
       "currency": "BYN",
-      "rate": 5.3,
+      "rate": 4.8,
       "termMonths": 2,
-      "yieldTotal": 1.0,
+      "yieldTotal": 0.9,
       "capitalization": true,
       "tags": [
         "Пополнение",
