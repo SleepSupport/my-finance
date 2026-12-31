@@ -3388,5 +3388,26 @@
       "minRate": 0.0,
       "count": 23
     }
+  },
+  {
+    "date": "2026-12-31",
+    "BYN": {
+      "maxRate": 13.8,
+      "avgRate": 6.87,
+      "minRate": 0.5,
+      "count": 147
+    },
+    "USD": {
+      "maxRate": 2.1,
+      "avgRate": 0.61,
+      "minRate": 0.0,
+      "count": 38
+    },
+    "EUR": {
+      "maxRate": 0.1,
+      "avgRate": 0.05,
+      "minRate": 0.0,
+      "count": 23
+    }
   }
 ]

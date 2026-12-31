@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T12:35:37.408725+00:00",
+  "updatedAt": "2026-12-31T12:54:20.213723+00:00",
   "source": "myfin.by",
-  "count": 209,
+  "count": 208,
   "offers": [
     {
       "bank": "Банк ВТБ (Беларусь)",
@@ -168,9 +168,9 @@
       "bankSlug": "bank-vtb",
       "product": "Мои условия онлайн (безотзывный)",
       "currency": "BYN",
-      "rate": 4.8,
+      "rate": 5.8,
       "termMonths": 1,
-      "yieldTotal": 0.66,
+      "yieldTotal": 0.8,
       "capitalization": true,
       "tags": [
         "Капитализация",
@@ -328,9 +328,9 @@
       "bankSlug": "bank-vtb",
       "product": "Мои условия (безотзывный)",
       "currency": "BYN",
-      "rate": 4.7,
+      "rate": 5.7,
       "termMonths": 1,
-      "yieldTotal": 0.64,
+      "yieldTotal": 0.78,
       "capitalization": true,
       "tags": [
         "Капитализация",
@@ -2335,20 +2335,6 @@
         "Фиксированная ставка"
       ],
       "url": "https://myfin.by/bank/technobank/vklady/2200-optimalnyj-v-byn-onlajn?utm_source=myfin&utm_medium=organic&utm_campaign=product"
-    },
-    {
-      "bank": "ПриорЛайф",
-      "bankSlug": null,
-      "product": "",
-      "currency": "USD",
-      "rate": 4.23,
-      "termMonths": 36,
-      "yieldTotal": 12.69,
-      "capitalization": false,
-      "tags": [
-        "Фиксированная ставка"
-      ],
-      "url": ""
     },
     {
       "bank": "Белагропромбанк",
